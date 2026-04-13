@@ -166,8 +166,8 @@ MonoBehaviour:
   ComboDamageWindows:
   - Enabled: 1
     DamageMultiplier: 1
-    StartNormalized: 0.4842708
-    EndNormalized: 0.920958
+    StartNormalized: 0.47409788
+    EndNormalized: 0.9107849
     ExtraWindows: []
   - Enabled: 1
     DamageMultiplier: 1
@@ -207,6 +207,7 @@ MonoBehaviour:
   ComboLateBuffer: 0.2
   ComboPriority: 25
   AutoTargetTurnSpeed: 540
+  AttackGeometry: {fileID: 0}
   AttackGeometryId: 
   AttackerHitStopDuration: 0
   SprintCameraPreset: {fileID: 11400000, guid: 7d284d21bb04e824aba09ad91963a1b8, type: 2}
